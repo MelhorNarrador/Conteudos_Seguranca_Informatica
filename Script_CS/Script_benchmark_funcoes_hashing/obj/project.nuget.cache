@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ncT0ZMQe0rY=",
+  "success": true,
+  "projectFilePath": "D:\\Users\\pedro\\Documents\\GitHub\\Conteudos_Seguranca_Informatica\\Script_CS\\Script_benchmark_funcoes_hashing\\Script_benchmark_funcoes_hashing.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\pedro\\.nuget\\packages\\bcrypt.net-next\\4.2.0\\bcrypt.net-next.4.2.0.nupkg.sha512",
+    "C:\\Users\\pedro\\.nuget\\packages\\konscious.security.cryptography.argon2\\1.3.1\\konscious.security.cryptography.argon2.1.3.1.nupkg.sha512",
+    "C:\\Users\\pedro\\.nuget\\packages\\konscious.security.cryptography.blake2\\1.1.1\\konscious.security.cryptography.blake2.1.1.1.nupkg.sha512"
+  ],
+  "logs": []
+}
